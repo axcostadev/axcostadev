@@ -14,7 +14,7 @@
 
 ## Sobre mim
 
-Supervisor do setor de **Corte** na indústria calçadista, com formação técnica em informática e o hábito de transformar problemas do chão de fábrica em software.
+Técnico de Processo do setor de **Corte** na indústria calçadista, com formação técnica em informática e o hábito de transformar problemas do chão de fábrica em software.
 
 Desenvolvo ferramentas internas que acompanham produção, medem eficiência das máquinas de corte e automatizam rotinas que antes eram feitas à mão.
 
