@@ -40,19 +40,6 @@ Desenvolvo ferramentas internas que acompanham produção, medem eficiência das
 
 ---
 
-## Projetos em destaque
-
-> A maioria dos projetos abaixo é de uso interno e fica em repositórios privados.
-
-| Projeto | O que faz | Stack |
-|---|---|---|
-| **SLC — Sistema de Leitura de Corte** | Leitura e rastreio de ordens de fabricação por setor do corte, com telas por máquina | Excel VBA |
-| **Monitoramento de Máquinas** | Coleta o estado das máquinas de corte em tempo real e gera relatórios de produção | PowerShell · VBA · Access |
-| **Economia Dashboard** | Painel de eficiência de encaixe (aproveitamento de material) | Excel VBA |
-| **Encaixe Automático** | Cadastro de modelos, componentes e materiais com módulo de encaixe e dashboard | Electron · JavaScript → VBA |
-| **Gerador de Manual / Escala** | Gera as fichas técnicas de escala dos modelos para o corte | Excel VBA |
-
----
 
 ## Contato
 
